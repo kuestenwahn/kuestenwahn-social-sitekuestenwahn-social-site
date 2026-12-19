@@ -1,2 +1,2 @@
-# kuestenwahn-social-sitekuestenwahn-social-site
+# kuestenwahn-social-site
 Official website for Küstenwahn Social
